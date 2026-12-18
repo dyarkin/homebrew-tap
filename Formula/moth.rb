@@ -1,27 +1,27 @@
 class Moth < Formula
   desc "CLI tool for managing and composing config files"
   homepage "https://github.com/dyarkin/moth"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dyarkin/moth/releases/download/v0.1.0/moth-darwin-arm64.tar.gz"
-      sha256 "f34190ea60d1b051e581b120133d3de4df13898f739ed2b09d100ba7a4d2b7e2"
+      url "https://github.com/dyarkin/moth/releases/download/v0.2.0/moth-darwin-arm64.tar.gz"
+      sha256 "018c302416fbbf44e7530ee7305386da864a691b1782713c643086cd8f18708d"
     end
     on_intel do
-      url "https://github.com/dyarkin/moth/releases/download/v0.1.0/moth-darwin-x64.tar.gz"
-      sha256 "ae0d5b2a574713f4609e4721403a5fe9188989c59c59abcd26d8495aee75affa"
+      url "https://github.com/dyarkin/moth/releases/download/v0.2.0/moth-darwin-x64.tar.gz"
+      sha256 "edd71057a01df0834d4e31e94db7bba71d98241c5adcff6f491c678cd54ad088"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dyarkin/moth/releases/download/v0.1.0/moth-linux-arm64.tar.gz"
-      sha256 "6343897af6c953cd00e418a9ad0208219ab85ea87fd86645bfcf3e65f5f982b7"
+      url "https://github.com/dyarkin/moth/releases/download/v0.2.0/moth-linux-arm64.tar.gz"
+      sha256 "6054054eb77c325158dffa90cd07244e457ccfa0c92b3c3f0e85bacae4c64293"
     end
     on_intel do
-      url "https://github.com/dyarkin/moth/releases/download/v0.1.0/moth-linux-x64.tar.gz"
-      sha256 "06e9c79a2dba4aaba342289e77ade42f71a2f62fb98b1263040edc57b60d01c1"
+      url "https://github.com/dyarkin/moth/releases/download/v0.2.0/moth-linux-x64.tar.gz"
+      sha256 "d1dc8a66e09e3bbc4257a8c5d6ff8dfd6483ae51f49c3c936a7c744d27721707"
     end
   end
 
